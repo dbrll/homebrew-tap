@@ -1,8 +1,8 @@
 class Amux < Formula
   desc "No-nonsense agent multiplexer for macOS"
   homepage "https://github.com/dbrll/amux"
-  url "https://github.com/dbrll/amux/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "1f3962c27bd73411ecfafe451f9bf78c6f37250189c6547ed05e5641182e6cfb"
+  url "https://github.com/dbrll/amux/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "31e37547bed7c3e884347a680a1edcdb71a2583f51a1a44e41f6becee6cdd5db"
   license "MIT"
 
   depends_on macos: :ventura
